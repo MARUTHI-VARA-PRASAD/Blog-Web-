@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # BlogApp
 
 ### [Live App](https://drblog.herokuapp.com/)
@@ -35,3 +36,7 @@ A blog web application made with use of the following technologies,
 ## Upcoming features
 
 - Like/unlike post
+=======
+# Blog-Web-
+an excellent backend application it is instagram for novels and written blogs 
+>>>>>>> dc35c9af811d717db0d00381be7a2870100c986c
